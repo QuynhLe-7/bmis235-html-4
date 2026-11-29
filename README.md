@@ -1,15 +1,16 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: Quynh’s Pets
 
-**Name:** YOUR NAME
-**GU username:** YOUR-GU-USERNAME
+**By:** Quynh Le (GU username: QuynhLe)  
+**Live site:** [Quynh’s Pets](https://quynhle-7.github.io/bmis235-html-4/)
 
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-3/
+## My path
 
-Instructions: https://gu-27.github.io/html-module/html-3.html
+I chose Path 1 to build on my HTML-3 pet site and give Pepsi, Cacao, and Molly their own pages with stories and photos.
 
-## What's in this folder
+## By hand vs by AI
 
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+**I made:** I built the original HTML-3 pet site and supplied the stories and photos about my pets.
+
+**AI assisted with:** Renaming pages, restoring the Molly page from my HTML-3 site, fixing the shared navigation, editing the English pet profiles, cropping and adding my photos with alt text, adapting the Banner, Photo Gallery, and Questions and Answers blocks, and adding three CSS changes in separate commits. AI also drafted this README.
+
+**Testing so far:** With AI assistance, I checked that all four pages open on GitHub Pages, their menus point to the same four pages, and the five pet photos appear. We followed the home banner’s “Meet Pepsi” link and opened one question on Molly’s page. The final click-through of every menu link on every page is pending.
