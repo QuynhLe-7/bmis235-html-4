@@ -113,3 +113,8 @@ nav a:focus-visible img {
     outline: 2px solid #e2ecd9;
     outline-offset: 2px;
 }
+
+h1 {
+    margin: 32px auto 16px;
+    text-align: center;
+}
