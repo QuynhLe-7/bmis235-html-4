@@ -66,6 +66,7 @@ footer {
     background-color: #235b3c;
     color: white;
     text-align: center;
+   
 }
 .blk-banner h2 { font-size: 36px; margin: 0 0 10px; }
 .blk-banner p { margin: 0 auto 24px; }
@@ -106,3 +107,9 @@ footer {
 }
 .blk-faq summary { color: #235b3c; font-weight: bold; cursor: pointer; }
 .blk-faq p { margin: 10px 0 0; }
+
+nav a:hover img,
+nav a:focus-visible img {
+    outline: 2px solid #e2ecd9;
+    outline-offset: 2px;
+}
